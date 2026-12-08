@@ -1,5 +1,6 @@
 {
-  "devDependencies": {
-    "@types/node": "^26.6.11"
-  }
+	"devDependencies": {
+		"@types/node": "^26.6.11",
+		"typescript": "^5.0.0"
+	}
 }
