@@ -12,7 +12,7 @@ for (let i = 1; i <= n; i++) {
 
 let rounds = 1 // at least there will be one round
 for (let i = 2; i <= n; i++) {
-	if (mp.get(i)! > mp.get(i - 1)!) rounds++
+	if (mp.get(i)! < mp.get(i - 1)!) rounds++
 }
 
 console.log(rounds)
