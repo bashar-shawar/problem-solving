@@ -1,24 +1,16 @@
-const fs = require('fs')
+function maximumToys(prices: number[], k: number) {
+  // Write your code here
+  prices.sort((a, b) => a - b)
 
-let I = 0
-const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/).map(Number)
+  let sum = 0
+  let mx = 0
 
-let n = input[I++]
-let k = input[I++]
-let arr = Array(n).fill(0)
+  for (let i = 0; i < prices.length; i++) {
+    if (prices[i]! + sum <= k) {
+      sum += prices[i]!
+      mx++
+    } else break
+  }
 
-for (let i = 0; i < n; i++) arr[i] = input[I++]
-
-arr.sort((a, b) => a - b)
-
-let ans = 0
-for (let i = 0; i < n; i++) {
-	if (arr[i] <= k) {
-		ans++
-		k -= arr[i]
-	} else {
-		console.log(ans)
-		process.exit(0)
-	}
+  return mx
 }
-console.log(ans)

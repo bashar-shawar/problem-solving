@@ -16,6 +16,6 @@ function rotLeft(a: number[], d: number) {
   return a
 
   // or just:
-  // a.push(a.shift())
+  // while (d--) a.push(a.shift())
   // return a
 }
